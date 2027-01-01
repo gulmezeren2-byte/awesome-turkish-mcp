@@ -21,7 +21,6 @@ Tüm girişler açık kaynaktır ve aksi belirtilmedikçe yerel (stdio) çalış
 
 ## Hukuk & Mevzuat
 
-- [mevzuat-mcp](https://github.com/saidsurucu/mevzuat-mcp) - `mevzuat.gov.tr` üzerinden güncel Türk mevzuatını arama ve okuma.
 - [kisisel-veri-maskeleme](https://github.com/pckolog35/kisisel-veri-maskeleme) - Word, Excel, PDF ve UYAP UDF belgelerindeki kişisel verileri (TC kimlik no, IBAN, telefon, ad, adres) bilgisayarda maskeler, ajana yalnız maskeli metni verir.
 
 ## Kamu & Resmî Kayıtlar
@@ -52,7 +51,6 @@ Tüm girişler açık kaynaktır ve aksi belirtilmedikçe yerel (stdio) çalış
 
 Aynı ekosistemdeki ajan-odaklı CLI'lar, skill'ler ve kütüphaneler — MCP sunucusu değiller ama aynı iş için yapıldılar.
 
-- [yargi-cli](https://github.com/saidsurucu/yargi-cli) - Türk hukuk veritabanlarına komut satırından erişim; AI ajanları için tasarlandı.
 - [borsapy](https://github.com/saidsurucu/borsapy) - Türk finans piyasaları için Python kütüphanesi (BIST hisseleri, fonlar, döviz).
 - [turkce-imla-skill](https://github.com/saidsurucu/turkce-imla-skill) - Türkçe imla ve dil bilgisi için Claude skill'i.
 - [markapatent-skill](https://github.com/saidsurucu/markapatent-skill) - Claude-in-Chrome ile TÜRKPATENT araması için Claude skill'i.
