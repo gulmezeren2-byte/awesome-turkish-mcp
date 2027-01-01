@@ -21,7 +21,6 @@ All entries are open source and, unless noted, run locally (stdio). Contribution
 
 ## Legal & Legislation
 
-- [mevzuat-mcp](https://github.com/saidsurucu/mevzuat-mcp) - Search and read current Turkish legislation from `mevzuat.gov.tr`.
 - [kisisel-veri-maskeleme](https://github.com/pckolog35/kisisel-veri-maskeleme) - Masks Turkish personal data (national ID, IBAN, phone, names, addresses) in Word, Excel, PDF and UYAP UDF files locally and returns only the masked text to the agent.
 
 ## Government & Public Records
@@ -52,7 +51,6 @@ All entries are open source and, unless noted, run locally (stdio). Contribution
 
 Agent-facing CLIs, skills and libraries in the same ecosystem — not MCP servers themselves, but built for the same job.
 
-- [yargi-cli](https://github.com/saidsurucu/yargi-cli) - Command-line access to Turkish legal databases, designed for AI agents.
 - [borsapy](https://github.com/saidsurucu/borsapy) - Python library for Turkish financial markets (BIST stocks, funds, FX).
 - [turkce-imla-skill](https://github.com/saidsurucu/turkce-imla-skill) - Claude skill for comprehensive Turkish spelling and grammar.
 - [markapatent-skill](https://github.com/saidsurucu/markapatent-skill) - Claude skill for TÜRKPATENT search via Claude-in-Chrome.
