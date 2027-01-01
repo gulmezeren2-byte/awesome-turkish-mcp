@@ -21,7 +21,6 @@ All entries are open source and, unless noted, run locally (stdio). Contribution
 
 ## Legal & Legislation
 
-- [yargi-mcp](https://github.com/saidsurucu/yargi-mcp) - Search Turkish courts and legal databases — Yargıtay, Danıştay, Anayasa Mahkemesi, Sayıştay, KVKK and more — as structured tools.
 - [mevzuat-mcp](https://github.com/saidsurucu/mevzuat-mcp) - Search and read current Turkish legislation from `mevzuat.gov.tr`.
 - [kisisel-veri-maskeleme](https://github.com/pckolog35/kisisel-veri-maskeleme) - Masks Turkish personal data (national ID, IBAN, phone, names, addresses) in Word, Excel, PDF and UYAP UDF files locally and returns only the masked text to the agent.
 
