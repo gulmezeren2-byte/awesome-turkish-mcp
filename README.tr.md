@@ -21,7 +21,6 @@ Tüm girişler açık kaynaktır ve aksi belirtilmedikçe yerel (stdio) çalış
 
 ## Hukuk & Mevzuat
 
-- [yargi-mcp](https://github.com/saidsurucu/yargi-mcp) - **Ücretli barındırılan hizmete (Yargı PRO) taşındı — artık açık kaynak sunucu değil.** Depo yalnızca bir yönlendirme; ücretsiz uç kapatıldı. Açık kaynak ölçütüne uyup uymadığına karar verilene dek kayıt için bırakıldı.
 - [mevzuat-mcp](https://github.com/saidsurucu/mevzuat-mcp) - `mevzuat.gov.tr` üzerinden güncel Türk mevzuatını arama ve okuma.
 - [kisisel-veri-maskeleme](https://github.com/pckolog35/kisisel-veri-maskeleme) - Word, Excel, PDF ve UYAP UDF belgelerindeki kişisel verileri (TC kimlik no, IBAN, telefon, ad, adres) bilgisayarda maskeler, ajana yalnız maskeli metni verir.
 

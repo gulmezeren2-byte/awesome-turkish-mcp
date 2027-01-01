@@ -21,7 +21,6 @@ All entries are open source and, unless noted, run locally (stdio). Contribution
 
 ## Legal & Legislation
 
-- [yargi-mcp](https://github.com/saidsurucu/yargi-mcp) - **Moved to a paid hosted service (Yargı PRO) — no longer an open-source server.** The repository is now a pointer; the free endpoint is shut down. Kept here for the record pending a decision on whether it still fits the open-source bar.
 - [mevzuat-mcp](https://github.com/saidsurucu/mevzuat-mcp) - Search and read current Turkish legislation from `mevzuat.gov.tr`.
 - [kisisel-veri-maskeleme](https://github.com/pckolog35/kisisel-veri-maskeleme) - Masks Turkish personal data (national ID, IBAN, phone, names, addresses) in Word, Excel, PDF and UYAP UDF files locally and returns only the masked text to the agent.
 
